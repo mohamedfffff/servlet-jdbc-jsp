@@ -1,0 +1,4 @@
+com\example\DBConnection.class
+com\example\TaskDAO.class
+com\example\Task.class
+com\example\TaskServlet.class
